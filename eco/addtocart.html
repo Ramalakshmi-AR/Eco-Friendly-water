@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <link href='https://fonts.googleapis.com/css?family=ADLaM Display' rel='stylesheet'>
+    <style>
+        body {
+    font-family: 'ADLaM Display';
+    font-size: 22px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 350px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  color: #0073e6;
+  font-size: 22px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #155FD0;
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00aaff;
+}
+
+
+.hero {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+        .product-highlight {
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f8ff;
+  color: #333;
+}
+
+.product-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.product-image img {
+  max-width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-details {
+  max-width: 600px;
+}
+
+.product-details h2 {
+  font-size: 28px;
+  color: #0077b6;
+  margin-bottom: 20px;
+}
+
+.features {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.cart-button {
+  background-color: #0077b6;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 30px;
+  transition: background-color 0.3s ease;
+}
+
+.cart-button:hover {
+  background-color: #023e8a;
+}
+
+.description p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+
+ .testimonial-section {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f2f2f2;
+  overflow: hidden;
+}
+
+.testimonial-section h2 {
+  font-size: 28px;
+  color: #0073e6;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.testimonial-carousel {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.testimonial-track {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.6s ease-in-out;
+}
+
+
+.testimonial-card {
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  padding: 25px;
+  flex: 0 0 auto;
+  width: 250px;
+}
+
+.testimonial-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.testimonial-card .stars {
+  color: gold;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.testimonial-card p {
+  font-size: 15px;
+  line-height: 1.5;
+  
+}
+
+
+@media (min-width: 768px) {
+  .testimonial-card {
+    width: calc(50% - 20px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .testimonial-card {
+    width: calc(33.33% - 20px); 
+  }
+}
+
+footer {
+    background: url(ocean.jpg) center center/cover no-repeat;
+    color: white;
+    padding: 40px 20px 60px;
+    text-align: center;
+  }
+  .footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .footer-column {
+    min-width: 150px;
+    flex: 1;
+  }
+  .footer-column h3 {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .footer-column ul li {
+    margin: 10px 0;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 22px;
+  }
+  .social-icons {
+    display: flex;
+    margin-top: 20px;
+    column-gap: 20px;
+   
+  }
+  .social-icons img {
+    width: 30px;
+    margin: 0 10px;
+    cursor: pointer;
+    filter: invert(1);
+  }
+  .copyright {
+    color: black;
+    background: white;
+    padding: 10px 0;
+    font-weight: 700;
+    margin-top: 20px;
+    text-align: center;
+  }
+  @media (max-width: 700px) {
+    .footer-container,ul  {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .logo img{
+      width: 100px;
+    }
+    .footer-column {
+      text-align: center;
+      max-width: 300px;
+    }
+  }
+
+  .bottle{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+  }
+  .bottle img{
+    width: 100px;
+    height:100px;
+  }
+  .bot{
+    display: flex;
+    column-gap: 20px;
+    flex-direction: row;
+  }
+  .product-card {
+  
+  border-radius: 12px;
+  font-size: 36px;
+  padding: 20px;
+ 
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+.product-card button{
+  width:400px;
+  background-color: #155FD0;
+  color:white;
+  height:50px;
+  border-radius: 12px;
+  border: none;
+  font-size: 24px;
+}
+        </style>
+</head>
+<body>
+
+   <header>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="our.html">Our Story</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html"><i class="fa fa-user-circle-o" style="font-size:24px"></i></a></li>
+        <li><a href="addtocart.html"><i class="fa fa-shopping-cart" style="font-size:24px"></i></a></li>      
+      </ul>
+    </nav>
+  </header>
+
+  
+   <div class="product-highlight">
+    <div class="bot">
+     <div class="bottle">
+    <img src="44.png" alt="bottle">
+    <img src="41.png" alt="bottle">
+    <img src="42.png" alt="bottle">
+    <img src="43.png" alt="bottle">
+    </div>
+  <div class="product-content">
+    
+    <div class="product-image">
+     
+      <img src="44.png" alt="Water-to-Go Bottle">
+    </div>
+    </div>
+
+    <div class="product-details">
+      
+      <div class="product-card">
+       
+  
+      <h3>Large Water Purifier Bottle (25oz / 750cl)</h3>
+      <p class="price"><span class="old-price">Rs. 8800/-</span> Rs. 7800/-</p>
+      <p class="rating" style="color:orange">★★★★★</p>
+      <button><a href="check.html">Add to Cart</a></button>
+    </div>
+      <ul class="features">
+        <li>✅ Pure Water Anywhere</li>
+        <li>✅ Removes Viruses</li>
+        <li>✅ Little Waste</li>
+        <li>✅ Fast & Easy</li>
+      </ul>
+
+      <button class="cart-button"><a href="check.html">Add to Cart</a></button>
+
+      <div class="description">
+        <p><strong>Fast 2–3 day delivery</strong> for most orders.</p>
+        <p><strong>NAMED BEST WATER BOTTLE FOR TRAVEL</strong> by Newsweek & USA Today.</p>
+        <p>Removes up to <strong>99.9999%</strong> of waterborne contaminants including <em>bacteria, viruses, microplastics, chlorine, and heavy metals</em>.</p>
+        <p><strong>Filters viruses:</strong> Most other filter bottles provide no protection against viruses.</p>
+        <p>Removes <em>bacteria, chemicals, pesticides, heavy metals, microplastics</em>.</p>
+        <p><strong>MOST EARTH FRIENDLY BOTTLE AVAILABLE:</strong> Reduces plastic waste and carbon footprint while supporting sustainable practices.</p>
+        <p><strong>NO LEAK LIFETIME GUARANTEE:</strong> Our new lid design is leakproof and easy to use.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<section class="testimonial-section">
+  <h2>What our customers say</h2>
+
+  <div class="testimonial-carousel">
+    <div class="testimonial-track">
+
+      <div class="testimonial-card">
+        <h3>Katherine P.</h3>
+        <p class="stars">★★★★★</p>
+        <p>I live in a very old apartment with very old pipes, but this water bottle’s built-in filter improves the taste and quality without the frustration and waste of store-bought water bottles.</p>
+      </div>
+
+      <div class="testimonial-card">
+        <h3>Rhiannon</h3>
+        <p class="stars">★★★★★</p>
+        <p>I find the size of the bottle just a bit smaller than expected, but the performance of the filter is simple and effective.</p>
+      </div>
+
+      <div class="testimonial-card">
+        <h3>Twohig</h3>
+        <p class="stars">★★★★★</p>
+        <p>I tested this with pepper and a little bit of dirt. After filtration I had no particulates in the water. It tasted just like my filtered tap water. The bottle is easy to use and the filter is easy to change.</p>
+      </div>
+
+      <div class="testimonial-card">
+        <h3>Alexandra</h3>
+        <p class="stars">★★★★★</p>
+        <p>The design of this eco filter bottle is sleek and stylish. The filtration process is quick, and the water tastes amazing!</p>
+      </div>
+
+      <div class="testimonial-card">
+        <h3>Michael</h3>
+        <p class="stars">★★★★★</p>
+        <p>This bottle is great for travel and everyday use. The water tastes cleaner and fresher than before. Totally worth it!</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>Shop</li>
+        <li>Our Story</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Products</h3>
+      <ul>
+        <li>Water Bottles</li>
+        <li>Accessories</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Customer Service</h3>
+      <ul>
+        <li>Contact</li>
+        <li>Account</li>
+        <li>Cart</li>
+        <li>Tracking Order</li>
+      </ul>
+      <div class="social-icons">
+       <i class="fa fa-facebook-square" style="font-size:24px"></i>
+        <i class="fa fa-instagram" style="font-size:24px"></i>
+        <i class="fa fa-twitter" style="font-size:24px"></i>
+      </div>
+    </div>
+    <div class="footer-column">
+      <h3>Policies</h3>
+      <ul>
+        <li>Terms & Condition</li>
+        <li>Accessibility Statement</li>
+        <li>Refund & Return Policy</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="copyright">
+  © 2025 Ec Filter Bottles. All Rights Reserved
+</div>
+
+
+<script>
+    const track = document.querySelector('.testimonial-track');
+  const cards = document.querySelectorAll('.testimonial-card');
+
+  let index = 0;
+
+  function autoSlide() {
+    index++;
+    if (index >= cards.length) {
+      index = 0; 
+    }
+
+    const cardWidth = cards[0].getBoundingClientRect().width + 20; 
+    track.style.transform = `translateX(${-index * cardWidth}px)`;
+  }
+
+   setInterval(autoSlide, 3000);
+    </script>
+
+
+</body>
+</html>

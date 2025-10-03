@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Interface</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <link href='https://fonts.googleapis.com/css?family=ADLaM Display' rel='stylesheet'>
+    <style>
+        body {
+    font-family: 'ADLaM Display';
+    font-size: 22px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 350px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  color: #0073e6;
+  font-size: 22px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #155FD0;
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00aaff;
+}
+
+
+.hero {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  align-items: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.payment-block {
+    width: 400px;
+  margin-bottom: 20px;
+  border:1px solid black;
+  border-radius: 18px;
+}
+
+.toggle-btn {
+  width: 400px;
+  padding: 12px;
+  
+  border-radius: 4px;
+  text-align: left;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.details {
+  display: none;
+  align-items: center;
+  width: 350px;
+  margin-top: 10px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.details input {
+  width: 95%;
+  padding: 10px;
+  margin-bottom: 10px;
+ 
+  border-radius: 4px;
+}
+
+.upi-options button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+ 
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.upi-options button:hover {
+  background-color: #ddd;
+}
+
+.upi-options img{
+    width:50px;
+}
+.buy-btn {
+  width: 300px;
+  background-color: #0078BA;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.upi-options{
+    display: flex;
+}
+ button{
+    display: flex;
+    flex-direction: column;
+}
+
+.buy-btn:hover {
+  background-color: #388e3c;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scaleY(0.95); }
+  to { opacity: 1; transform: scaleY(1); }
+}
+.upi-options button.selected {
+  background-color: #2196f3;
+  color: white;
+}
+
+footer {
+    background: url(ocean.jpg) center center/cover no-repeat;
+    color: white;
+    padding: 40px 20px 60px;
+    text-align: center;
+  }
+  .footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .footer-column {
+    min-width: 150px;
+    flex: 1;
+  }
+  .footer-column h3 {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .footer-column ul li {
+    margin: 10px 0;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 22px;
+  }
+  .social-icons {
+    display: flex;
+    margin-top: 20px;
+    column-gap: 20px;
+   
+  }
+  .social-icons img {
+    width: 30px;
+    margin: 0 10px;
+    cursor: pointer;
+    filter: invert(1);
+  }
+  .copyright {
+    color: black;
+    background: white;
+    padding: 10px 0;
+    font-weight: 700;
+    margin-top: 20px;
+    text-align: center;
+  }
+  @media (max-width: 700px) {
+    .footer-container,ul  {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .logo img{
+      width: 100px;
+    }
+    .footer-column {
+      text-align: center;
+      max-width: 300px;
+    }
+  }
+
+  .step-tracker {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 30px 0;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  color: #999;
+}
+
+.step span {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background-color: #ccc;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 50%;
+  line-height: 40px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.step.active span {
+  background-color: #28a745; 
+}
+
+.step.active p {
+  color: #28a745;
+  font-weight: 600;
+}
+
+    </style>
+</head>
+<body>
+
+   <header>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="our.html">Our Story</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html"><i class="fa fa-user-circle-o" style="font-size:24px"></i></a></li>
+        <li><a href="addtocart.html"><i class="fa fa-shopping-cart" style="font-size:24px"></i></a></li>      
+      </ul>
+    </nav>
+  </header>
+<br><br>
+
+<div class="step-tracker">
+  <div class="step active">
+    <span>1</span>
+    
+  </div>
+  <div class="step">
+    <span>2</span>
+   
+  </div>
+  <div class="step">
+    <span>3</span>
+   
+  </div>
+</div>
+
+  <div class="container">
+    <h2>Payment Details</h2>
+
+  
+    <div class="payment-block">
+      <button class="toggle-btn" data-target="card-details">
+        Credit / Debit Card ▼
+      </button>
+      <div class="details" id="card-details">
+        <input type="text" placeholder="Card Number" required>
+        <input type="text" placeholder="CVV" required>
+        <input type="text" placeholder="Expiry Date" required>
+        <input type="text" placeholder="Name" required>
+      </div>
+    </div>
+
+
+    <div class="payment-block">
+      <button class="toggle-btn" data-target="upi-details">
+        UPI ▼
+      </button>
+      <div class="details" id="upi-details">
+        <div class="upi-options">
+          <button>GPay<i class="fa fa-credit-card" style="font-size:24px"></i></button>
+          <button>Pay<i class="fa fa-cc-paypal" style="font-size:24px"></i></button>
+          <button>Mastercard<i class="fa fa-cc-mastercard" style="font-size:24px"></i></button>
+          <button>VISA<i class="fa fa-cc-visa" style="font-size:24px"></i></button>
+         
+        </div>
+      </div>
+    </div>
+
+   
+        <label>
+          <input type="radio" /> Select Cash on Delivery
+        </label>
+      </div>
+    </div>
+
+   <center> <button class="buy-btn" id="buy-btn"><a href="order.html">Proceed to Buy</a></button></center>
+  </div>
+<br><br>
+
+  <footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>Shop</li>
+        <li>Our Story</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Products</h3>
+      <ul>
+        <li>Water Bottles</li>
+        <li>Accessories</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Customer Service</h3>
+      <ul>
+        <li>Contact</li>
+        <li>Account</li>
+        <li>Cart</li>
+        <li>Tracking Order</li>
+      </ul>
+      <div class="social-icons">
+       <i class="fa fa-facebook-square" style="font-size:24px"></i>
+        <i class="fa fa-instagram" style="font-size:24px"></i>
+        <i class="fa fa-twitter" style="font-size:24px"></i>
+      </div>
+    </div>
+    <div class="footer-column">
+      <h3>Policies</h3>
+      <ul>
+        <li>Terms & Condition</li>
+        <li>Accessibility Statement</li>
+        <li>Refund & Return Policy</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="copyright">
+  © 2025 Ec Filter Bottles. All Rights Reserved
+</div>
+
+  <script>
+ 
+document.querySelectorAll('.toggle-btn').forEach(button => {
+  button.addEventListener('click', () => {
+    const targetId = button.getAttribute('data-target');
+    const details = document.getElementById(targetId);
+
+    if (details.style.display === 'block') {
+      details.style.display = 'none';
+      button.textContent = button.textContent.replace('▲', '▼');
+    } else {
+      details.style.display = 'block';
+      button.textContent = button.textContent.replace('▼', '▲');
+    }
+  });
+});
+
+
+
+document.querySelector('.buy-btn').addEventListener('click', function (e) {
+  e.preventDefault(); 
+
+  let errors = [];
+
+ 
+  const cardSection = document.getElementById('card-details');
+  if (cardSection.style.display === 'block') {
+    const cardNumber = cardSection.querySelector('input[placeholder="Card Number"]').value.trim();
+    const cvv = cardSection.querySelector('input[placeholder="CVV"]').value.trim();
+    const expiry = cardSection.querySelector('input[placeholder="Expiry Date"]').value.trim();
+    const name = cardSection.querySelector('input[placeholder="Name"]').value.trim();
+
+    if (!/^\d{16}$/.test(cardNumber)) errors.push("Card number must be 16 digits.");
+    if (!/^\d{3}$/.test(cvv)) errors.push("CVV must be 3 digits.");
+    if (!/^(0[1-9]|1[0-2])\/\d{2}$/.test(expiry)) errors.push("Expiry must be in MM/YY format.");
+    if (name.length < 2) errors.push("Name must be at least 2 characters.");
+  }
+
+
+  const upiSection = document.getElementById('upi-details');
+  if (upiSection.style.display === 'block') {
+    const selectedUPI = upiSection.querySelector('.upi-options button.selected');
+    if (!selectedUPI) errors.push("Please select a UPI option.");
+  }
+
+
+  const codSection = document.getElementById('cod-details');
+  if (codSection.style.display === 'block') {
+    const codChecked = codSection.querySelector('input[type="checkbox"]').checked;
+    if (!codChecked) errors.push("Please check the Cash on Delivery option.");
+  }
+
+
+  if (errors.length > 0) {
+    alert("Please fix the following errors:\n\n" + errors.join("\n"));
+  } else {
+    alert("Payment submitted successfully!");
+    
+  }
+});
+
+
+document.querySelectorAll('.upi-options button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.upi-options button').forEach(b => b.classList.remove('selected'));
+    btn.classList.add('selected');
+  });
+});
+
+  </script>
+</body>
+</html>

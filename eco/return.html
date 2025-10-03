@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <link href='https://fonts.googleapis.com/css?family=ADLaM Display' rel='stylesheet'>
+    <style>
+        body {
+    font-family: 'ADLaM Display';
+    font-size: 22px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 350px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  color: #0073e6;
+  font-size: 22px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #155FD0;
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00aaff;
+}
+
+
+.hero {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+
+.policy-page {
+  max-width: 90%;
+  margin: 40px auto;
+  padding: 20px;
+  font-size: 22px;
+  
+}
+
+.policy-page h1 {
+  font-size: 28px;
+  color: #0077b6;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.policy-page h2 {
+  font-size: 20px;
+  color: #023e8a;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.policy-page p {
+  font-size: 22px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.policy-page a {
+  color: #0077b6;
+  text-decoration: underline;
+}
+
+.policy-page ol {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.policy-page ol li {
+  margin-bottom: 10px;
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+
+
+
+.refund-page {
+  max-width: 90%;
+  margin: 40px auto;
+  padding: 20px;
+  font-size: 22px;
+ 
+ 
+}
+
+.refund-page h1 {
+  font-size: 28px;
+  color: #0077b6;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.refund-section {
+  margin-bottom: 30px;
+}
+
+.refund-section h2 {
+  font-size: 20px;
+  color: #023e8a;
+  margin-bottom: 10px;
+}
+
+.refund-section p {
+  font-size: 22px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.refund-section a {
+  color: #0077b6;
+  text-decoration: underline;
+}
+
+
+footer {
+    background: url(ocean.jpg) center center/cover no-repeat;
+    color: white;
+    padding: 40px 20px 60px;
+    text-align: center;
+  }
+  .footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .footer-column {
+    min-width: 150px;
+    flex: 1;
+  }
+  .footer-column h3 {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .footer-column ul li {
+    margin: 10px 0;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 22px;
+  }
+  .social-icons {
+    display: flex;
+    margin-top: 20px;
+    column-gap: 20px;
+   
+  }
+  .social-icons img {
+    width: 30px;
+    margin: 0 10px;
+    cursor: pointer;
+    filter: invert(1);
+  }
+  .copyright {
+    color: black;
+    background: white;
+    padding: 10px 0;
+    font-weight: 700;
+    margin-top: 20px;
+    text-align: center;
+  }
+  @media (max-width: 700px) {
+    .footer-container,ul  {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .logo img{
+      width: 100px;
+    }
+    .footer-column {
+      text-align: center;
+      max-width: 300px;
+    }
+  }
+        </style>
+</head>
+<body>
+
+   <header>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="our.html">Our Story</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html"><i class="fa fa-user-circle-o" style="font-size:24px"></i></a></li>
+        <li><a href="addtocart.html"><i class="fa fa-shopping-cart" style="font-size:24px"></i></a></li>      
+      </ul>
+    </nav>
+  </header>
+
+    <div class="policy-page">
+  <h1>Refund and Return Policy</h1>
+
+  <section class="standard-policy">
+    <p>
+      We stand by what we sell. If you're not fully satisfied, you may return your purchase for replacement or refund within <strong>60 days</strong> of purchase.
+    </p>
+    <h2>Standard Orders (everything except Buy with Prime)</h2>
+    <p>
+      To initiate a return, <a href="#">click here</a>. Once we receive your request, we will send you a customized label to return your order. Once received, a refund is issued.
+    </p>
+  </section>
+
+  <section class="prime-policy">
+    <h2>Buy with Prime Orders</h2>
+    <p>If you bought using Buy With Prime, you can return orders by following these steps:</p>
+    <ol>
+      <li>Open the order confirmation email and choose <strong>View Order</strong>.</li>
+      <li>Choose <strong>Order Details</strong> to see the order details page.</li>
+      <li>Choose <strong>Return</strong> on the order details page.</li>
+      <li><em>Note: The Return button appears only after the order is delivered.</em></li>
+      <li>Enter any additional information about the return, such as the reason.</li>
+      <li>Confirm the estimated refund amount and summary to create the return.</li>
+      <li>When the return is created, a confirmation email is sent.</li>
+      <li>From the confirmation email, choose <strong>Print Return Label</strong> and attach it to the package.</li>
+      <li>Drop the return off at the location listed on the label.</li>
+    </ol>
+  </section>
+</div>
+
+
+<div class="refund-page">
+ 
+  <section class="refund-section">
+    <h2>Refunds</h2>
+    <p>
+      If your return is received and inspected, we will send you an email to notify you that we have received your returned item.
+      We will also notify you of the approval or rejection of your refund.
+    </p>
+    <p>
+      Once you are approved, your refund will be processed, and a credit will automatically be applied to your credit card or original method of payment.
+    </p>
+  </section>
+
+  <section class="refund-section">
+    <h2>Late or Missing Refunds</h2>
+    <p>If you haven’t received a refund yet, first check your bank account again.</p>
+    <p>Then contact your credit card company—it may take some time before your refund is officially posted.</p>
+    <p>Next, contact your bank. There is often some processing time before a refund is posted.</p>
+    <p>If you’ve done all of this and still haven’t received your refund, please contact us at <a href="mailto:info@filterbottles.co">info@filterbottles.co</a>.</p>
+  </section>
+
+  <section class="refund-section">
+    <h2>Need Help?</h2>
+    <p>Contact us at <a href="mailto:info@filterbottles.co">info@filterbottles.co</a> for questions related to refunds and returns.</p>
+  </section>
+</div>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>Shop</li>
+        <li>Our Story</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Products</h3>
+      <ul>
+        <li>Water Bottles</li>
+        <li>Accessories</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Customer Service</h3>
+      <ul>
+        <li>Contact</li>
+        <li>Account</li>
+        <li>Cart</li>
+        <li>Tracking Order</li>
+      </ul>
+      <div class="social-icons">
+       <i class="fa fa-facebook-square" style="font-size:24px"></i>
+        <i class="fa fa-instagram" style="font-size:24px"></i>
+        <i class="fa fa-twitter" style="font-size:24px"></i>
+      </div>
+    </div>
+    <div class="footer-column">
+      <h3>Policies</h3>
+      <ul>
+        <li>Terms & Condition</li>
+        <li>Accessibility Statement</li>
+        <li>Refund & Return Policy</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="copyright">
+  © 2025 Ec Filter Bottles. All Rights Reserved
+</div>
+
+
+
+</body>
+</html>

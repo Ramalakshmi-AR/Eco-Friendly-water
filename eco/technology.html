@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <link href='https://fonts.googleapis.com/css?family=ADLaM Display' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <link href='https://fonts.googleapis.com/css?family=ADLaM Display' rel='stylesheet'>
+    <style>
+        body {
+    font-family: 'ADLaM Display';
+    font-size: 22px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 350px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  color: #0073e6;
+  font-size: 22px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #155FD0;
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00aaff;
+}
+
+
+.hero {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 350px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  color: #0073e6;
+  font-size: 22px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #155FD0;
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00aaff;
+}
+
+
+.hero {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+        .performance-section {
+  padding: 40px;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f8ff;
+  color: #333;
+  text-align: center;
+}
+
+.performance-section h2 {
+  font-size: 28px;
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.performance-section .subtitle {
+  font-size: 16px;
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.water-container {
+  width: 180px;
+  padding: 20px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.water-container .droplets {
+  width: 20px;
+  height: 20px;
+  background: #aaf;
+  border-radius: 50%;
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: drip 1.5s infinite;
+}
+
+@keyframes drip {
+  0% { top: -10px; opacity: 0; }
+  50% { top: 10px; opacity: 1; }
+  100% { top: 30px; opacity: 0; }
+}
+
+.water-container .liquid {
+  width: 100%;
+  height: 100px;
+  border-radius: 0 0 20px 20px;
+  margin-bottom: 10px;
+}
+
+.water-container.blue .liquid { background: #90e0ef; }
+.water-container.orange .liquid { background: #f9a03f; }
+.water-container.pink .liquid { background: #f78da7; }
+
+.water-container ul {
+  list-style: none;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+        
+          .filter-section {
+  display: flex;
+  flex-direction: column;
+ 
+ 
+  padding: 40px;
+ 
+  background: #f5f5f5;
+  color: #333;
+}
+
+.filter-text {
+display: flex;
+justify-content: space-between;
+ 
+  padding-right: 40px;
+}
+
+.filter-section h2 {
+  font-size: 28px;
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+
+
+.filter-text p {
+  font-size: 26px;
+  line-height: 1.6;
+  max-width: 60%;
+}
+
+.filter-text img{
+  min-width: 40%;
+}
+
+.performance-section h1{
+font-size: 36px;
+color:#0077b6;
+}
+
+.performance-section .subtitle{
+  font-size: 26px;
+  width: 90%;
+}
+
+.contaminant-section {
+ 
+  
+  background-color: #f8f9fa;
+  color: #333;
+  max-width: 100%;
+
+}
+
+.contaminant-section h2 {
+  font-size: 28px;
+ color:#0073e6;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.contaminant-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.contaminant-list li {
+  
+  
+  
+  font-size: 28px;
+  
+}
+
+.contaminant-list li:hover{
+   background-image: linear-gradient(white,rgb(62, 198, 232));
+}
+
+.contaminant-detail {
+  background-color: #ffffff;
+ 
+  padding: 10px;
+  
+  border-radius: 8px;
+}
+
+.contaminant-detail h3 {
+  font-size: 3dvh;
+  margin-bottom: 10px;
+  color: #0077b6;
+}
+
+.contaminant-detail p {
+  font-size: 26px;
+  line-height: 1.6;
+}
+
+ footer {
+    background: url(ocean.jpg) center center/cover no-repeat;
+    color: white;
+    padding: 40px 20px 60px;
+    text-align: center;
+  }
+  .footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .footer-column {
+    min-width: 150px;
+    flex: 1;
+  }
+  .footer-column h3 {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .footer-column ul li {
+    margin: 10px 0;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 22px;
+  }
+  .social-icons {
+    display: flex;
+    margin-top: 20px;
+    column-gap: 20px;
+   
+  }
+  .social-icons img {
+    width: 30px;
+    margin: 0 10px;
+    cursor: pointer;
+    filter: invert(1);
+  }
+  .copyright {
+    color: black;
+    background: white;
+    padding: 10px 0;
+    font-weight: 700;
+    margin-top: 20px;
+    text-align: center;
+  }
+  @media (max-width: 700px) {
+    .footer-container,ul  {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .logo img{
+      width: 100px;
+    }
+    .footer-column {
+      text-align: center;
+      max-width: 300px;
+    }
+  }
+  .lead{
+    display: flex;
+  }
+
+        </style>
+</head>
+<body>
+
+
+   <header>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+     
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="our.html">Our Story</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html"><i class="fa fa-user-circle-o" style="font-size:24px"></i></a></li>
+        <li><a href="addtocart.html"><i class="fa fa-shopping-cart" style="font-size:24px"></i></a></li>
+        
+        
+      </ul>
+      
+    </nav>
+  </header>
+
+
+  <div class="hero">
+    <img src="56.png">
+  </div>
+
+  <center> <h1 style="color:#00aaff">Technology</h1></center>
+    <div class="filter-section">
+      <h2>Our Original Filter</h2>
+  <div class="filter-text">
+   
+    
+    <p>
+      Less than a millimeter in thickness, the filtration membrane is activated when exposed to water.
+      Using our own unique technology on a bed of microscopically pulverized carbon, the material attracts
+      and retains negatively charged particles around a host of contaminants lurking in waters around the world.
+    </p>
+    <div class="glass"><img src="55.png" alt="glass"></div>
+  </div>
+  
+    
+  
+</div>
+
+
+
+<div class="performance-section">
+  <h1>Performance</h1>
+  <p class="subtitle">
+    EPA and NSF approved lab tests show substantial retention of a variety of waterborne contaminants
+    lurking in sources around the world.
+  </p>
+
+ <div class="hero">
+    <img src="57.png">
+  </div>
+
+
+
+
+<div class="contaminant-section">
+  <h2>Learn About Contaminants</h2>
+
+  <ul class="contaminant-list">
+    <li>Lead</li>
+    <li>Giardia</li>
+    <li>Cryptosporidium</li>
+    <li>Chlorine</li>
+    <li>Microplastics</li>
+    <li>Escherichia coli</li>
+    <li>Bisphenol A</li>
+  </ul>
+
+  <div class="contaminant-detail">
+    <h1>Lead</h1>
+    <div class="lead" class="lead">
+    <p>
+      The most common sources of lead in drinking water are lead pipes, faucets, and plumbing fixtures.
+      Certain pipes that carry drinking water from the water source to the home may contain lead.
+      Household plumbing fixtures, welding solder, and pipe fittings made prior to 1986 may also contain lead.
+    </p>
+     <img src="58.png" alt="lead"></div>
+  </div>
+ 
+</div>
+
+
+<img src="75.png" alt="bottle">
+
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>Shop</li>
+        <li>Our Story</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Products</h3>
+      <ul>
+        <li>Water Bottles</li>
+        <li>Accessories</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Customer Service</h3>
+      <ul>
+        <li>Contact</li>
+        <li>Account</li>
+        <li>Cart</li>
+        <li>Tracking Order</li>
+      </ul>
+      <div class="social-icons">
+       <i class="fa fa-facebook-square" style="font-size:24px"></i>
+        <i class="fa fa-instagram" style="font-size:24px"></i>
+        <i class="fa fa-twitter" style="font-size:24px"></i>
+      </div>
+    </div>
+    <div class="footer-column">
+      <h3>Policies</h3>
+      <ul>
+        <li>Terms & Condition</li>
+        <li>Accessibility Statement</li>
+        <li>Refund & Return Policy</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="copyright">
+  © 2025 Ec Filter Bottles. All Rights Reserved
+</div>
+
+</body>
+</html>

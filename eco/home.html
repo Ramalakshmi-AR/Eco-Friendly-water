@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eco Filter Bottles</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <link href='https://fonts.googleapis.com/css?family=ADLaM Display' rel='stylesheet'>
+    <style>
+        body {
+    font-family: 'ADLaM Display';
+    font-size: 22px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 350px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  color: #0073e6;
+  font-size: 22px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #155FD0;
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00aaff;
+}
+
+
+.hero {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.carousel {
+  max-width: 100%;
+  position: relative;
+}
+
+.slides img {
+  width: 100%;
+  height: 85vh;
+  object-fit: cover;
+}
+
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 12px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  transition: 0.4s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.7);
+}
+
+
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: 0.4}
+  to {opacity: 1}
+}
+
+
+@media screen and (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .slides img {
+    height: 60vh;
+  }
+}
+
+
+ .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #fff;
+  }
+  .right-banner {
+    flex: 1;
+    width: 400px;
+    height: 200px;
+   
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-right: 20px;
+  }
+  .right-banner h2 {
+    font-size: 2em;
+    margin: 0 0 20px 0;
+  }
+  .right-banner button {
+    padding: 10px 20px;
+    font-size: 1em;
+    color: #1964d9;
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .left-slider {
+    flex: 1;
+    max-width: 500px;
+    position: relative;
+  }
+  .left-slider img {
+    width: 100%;
+    border-radius: 10px;
+    display: none;
+  }
+  .left-slider img.active {
+    display: block;
+  }
+
+  .card1{
+    display: flex;
+  }
+  .card {
+    position: relative;
+    background-color: #0078BA; 
+    color: white;
+    padding: 40px 60px;
+    max-width: 1000px;
+    margin: 40px auto;
+    border-radius: 0  0 350px / 0 0 100% 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .card2 {
+   
+    background-color: #0078BA; 
+    color: white;
+    padding: 40px 60px;
+    max-width: 1000px;
+   
+    border-radius:350px 0  0  /100% 0 0  0;
+    display: flex;
+    text-align: right;
+    justify-content: space-between;
+  }
+  .card-text {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.4;
+    max-width: 70%;
+    
+  }
+  .card-text1 {
+    font-weight: 700;
+    margin-left: 200px;
+    font-size: 20px;
+    line-height: 1.4;
+    max-width: 70%;
+    
+  }
+  .card-text p {
+    margin: 0 0 12px;
+  }
+  .card-image {
+    max-width: 280px;
+    margin-left: 20px;
+  }
+  .card-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .card-image1 {
+    max-width: 280px;
+    margin-left: 20px;
+  }
+  .card-image1 img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .epic-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.epic-text {
+   padding: 15px;
+    border-radius: 25px;
+       background-color: #0078BA;
+  flex: 1 1 600px;
+  max-width: 650px;
+  height:650px;
+}
+
+
+
+.epic-text ul li {
+    font-size: 22px;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  color:white;
+  font-weight: bold;
+}
+
+.epic-visual {
+  flex: 1 1 300px;
+  text-align: center;
+}
+
+.bottle-img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.component-labels {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.component-labels li {
+  margin-bottom: 0.5rem;
+}
+
+.label {
+  display: inline-block;
+  background-color: #c8e6c9;
+  color: #2e7d32;
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  font-size: 0.95rem;
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #fff;
+  }
+  .left-banner {
+    flex: 1;
+    height: 400px;
+    background: url(water.jpeg) no-repeat center center/cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-right: 20px;
+  }
+  .left-banner h2 {
+    font-size: 3em;
+    margin: 0 0 20px 0;
+  }
+  .left-banner button {
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: #1964d9;
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .right-slider {
+    flex: 1;
+    max-width: 400px;
+    position: relative;
+  }
+  .right-slider img {
+    width: 100%;
+    border-radius: 10px;
+    display: none;
+  }
+  .right-slider img.active {
+    display: block;
+  }
+
+  .testimonial-section {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f2f2f2;
+  overflow: hidden;
+}
+
+.testimonial-section h2 {
+  font-size: 28px;
+  color: #0073e6;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.testimonial-carousel {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.testimonial-track {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.6s ease-in-out;
+}
+
+
+.testimonial-card {
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  padding: 25px;
+  flex: 0 0 auto;
+  width: 250px;
+}
+
+.testimonial-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.testimonial-card .stars {
+  color: gold;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.testimonial-card p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #333;
+}
+
+
+@media (min-width: 768px) {
+  .testimonial-card {
+    width: calc(50% - 20px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .testimonial-card {
+    width: calc(33.33% - 20px); 
+  }
+}
+
+
+ footer {
+    background: url(ocean.jpg) center center/cover no-repeat;
+    color: white;
+    padding: 40px 20px 60px;
+    text-align: center;
+  }
+  .footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .footer-column {
+    min-width: 150px;
+    flex: 1;
+  }
+  .footer-column h3 {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .footer-column ul li {
+    margin: 10px 0;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 22px;
+  }
+  .social-icons {
+    display: flex;
+    margin-top: 20px;
+    column-gap: 20px;
+   
+  }
+  .social-icons img {
+    width: 30px;
+    margin: 0 10px;
+    cursor: pointer;
+    filter: invert(1);
+  }
+  .copyright {
+    color: black;
+    background: white;
+    padding: 10px 0;
+    font-weight: 700;
+    margin-top: 20px;
+    text-align: center;
+  }
+  @media (max-width: 700px) {
+     .footer-container,ul  {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .logo img{
+      width: 100px;
+    }
+    .footer-column {
+      text-align: center;
+      max-width: 300px;
+    }
+  }
+    </style>
+</head>
+<body>
+ 
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="our.html">Our Story</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html"><i class="fa fa-user-circle-o" style="font-size:24px"></i></a></li>
+        <li><a href="addtocart.html"><i class="fa fa-shopping-cart" style="font-size:24px"></i></a></li>      
+      </ul>
+    </nav>
+  </header>
+
+
+  <section class="hero">
+    <div class="carousel">
+      <div class="slides fade">
+        <img src="45.png" alt="Water pouring in glass">
+      </div>
+      <div class="slides fade">
+        <img src="46.png" alt="Eco friendly bottles">
+      </div>
+      <div class="slides fade">
+        <img src="47.png" alt="Pure water concept">
+      </div>
+       <div class="slides fade">
+        <img src="48.png" alt="Pure water concept">
+      </div>
+
+    
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+  </section><br><br>
+
+
+  <div class="container">
+  
+  <div class="left-slider">
+    <img src="68.png" class="active" alt="Image 1" />
+    <img src="69.png" alt="Image 2" />
+    <img src="70.png" alt="Image 3" />
+     <img src="71.png" alt="Image 4" />
+      <img src="72.png" alt="Image 5" />
+  </div>
+  <div class="right-banner">
+   <img src="2.png" alt="globe">
+  </div>
+</div><br><br>
+
+<div class="card1">
+<div class="card">
+  <div class="card-text">
+    <p>Most water filter bottles miss viruses. Ours doesn’t. Whether you’re hiking, camping, or traveling abroad, you need a water filtration bottle you can count on.</p>
+    <p>Contaminated water can carry viruses like Hepatitis A - and most filtered water bottles don't remove viruses. Our water filtration bottle captures viruses other bottles miss.</p>
+    <p>Made from sugarcane bioplastic, it's the most eco-friendly water purifier bottle available and trusted by 500,000+ adventurers worldwide.</p>
+  </div>
+ 
+</div>
+ <div class="card-image">
+  <a href="condition.html">
+    <img src="1.png" alt="Water Bottles"></a>
+  </div>
+  </div>
+
+<div class="card1">
+<a href="return.html">
+    <div class="card-image1">
+    <img src="1.png" alt="Water Bottles"></div>
+  </div>
+<div class="card2">
+  <div class="card-text1">
+    <p>Swish engineered, our bottles and fioters deliver pure water fast. They work by simply filling and squeezing the bottle as you would with any sport bottle. No chemicals,no hard pressing, no suction and no straws. They are made ofododess FDA complaint food grade materials which do not emot chemicals in warm weather. They are also BPA and phthalate free, yet they are powerful enougu to filter bacteria,, pathogens, protozoa, some virus and host of other contaminats from wate sources all around the world</p>
+     </div>
+</div>
+  </div><br><br>
+
+  <div class="epic-container">
+  <div class="epic-text">
+    <ul>
+    <li>Better protection for you.Better protection for your environment.
+    Water bottle filters viruses.</li>
+    <li>
+      Drinking bottled water doesn’t always mean safe. Most bottled water uses one basic filter that can’t eliminate dangerous viruses like Hepatitis A, leaving you at risk.
+    </li>
+    <li>
+      Epic Water Filters filtration bottles use triple filtration technology. The bottle combines three nano-filtration membranes, including electropositive filtration, to capture even the smallest contaminants down to viruses as tiny as 0.2 microns.
+    </li>
+    <li>
+      The Epic Filter Bottle is the most eco-friendly bottle available. Unlike bromated, machine-washable sugarcane plastic (from plants), our water purifier bottles are built to last. Each filter replaces 400 single-use plastic bottles, protecting you and the planet.
+    </li>
+    </ul>
+  </div>
+
+  <div class="epic-visual">
+    <a href="access.html">
+    <img src="76.png" alt="Epic Water Filter Bottle" class="bottle-img" /></a>
+     </div>
+</div>
+
+
+<div class="container">
+  <div class="left-banner">
+    <h2>End of<br> Season Sale</h2>
+    <button>Shop Now</button>
+  </div>
+  <div class="right-slider">
+    <img src="73.png" class="active" alt="Image 1" />
+    <img src="67.png" alt="Image 2" />
+    <img src="74.png" alt="Image 3" />
+  </div>
+</div>
+
+<section class="testimonial-section">
+  <h2>What our customers say</h2>
+
+  <div class="testimonial-carousel">
+    <div class="testimonial-track">
+
+      <div class="testimonial-card">
+        <h3>Katherine P.</h3>
+        <p class="stars">★★★★★</p>
+        <p>I live in a very old apartment with very old pipes, but this water bottle’s built-in filter improves the taste and quality without the frustration and waste of store-bought water bottles.</p>
+      </div>
+
+      <div class="testimonial-card">
+        <h3>Rhiannon</h3>
+        <p class="stars">★★★★★</p>
+        <p>I find the size of the bottle just a bit smaller than expected, but the performance of the filter is simple and effective.</p>
+      </div>
+
+      <div class="testimonial-card">
+        <h3>Twohig</h3>
+        <p class="stars">★★★★★</p>
+        <p>I tested this with pepper and a little bit of dirt. After filtration I had no particulates in the water. It tasted just like my filtered tap water. The bottle is easy to use and the filter is easy to change.</p>
+      </div>
+
+      <div class="testimonial-card">
+        <h3>Alexandra</h3>
+        <p class="stars">★★★★★</p>
+        <p>The design of this eco filter bottle is sleek and stylish. The filtration process is quick, and the water tastes amazing!</p>
+      </div>
+
+      <div class="testimonial-card">
+        <h3>Michael</h3>
+        <p class="stars">★★★★★</p>
+        <p>This bottle is great for travel and everyday use. The water tastes cleaner and fresher than before. Totally worth it!</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>Shop</li>
+        <li>Our Story</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Products</h3>
+      <ul>
+        <li>Water Bottles</li>
+        <li>Accessories</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Customer Service</h3>
+      <ul>
+        <li>Contact</li>
+        <li>Account</li>
+        <li>Cart</li>
+        <li>Tracking Order</li>
+      </ul>
+      <div class="social-icons">
+       <i class="fa fa-facebook-square" style="font-size:24px"></i>
+        <i class="fa fa-instagram" style="font-size:24px"></i>
+        <i class="fa fa-twitter" style="font-size:24px"></i>
+      </div>
+    </div>
+    <div class="footer-column">
+      <h3>Policies</h3>
+      <ul>
+        <li>Terms & Condition</li>
+        <li>Accessibility Statement</li>
+        <li>Refund & Return Policy</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="copyright">
+  © 2025 Ec Filter Bottles. All Rights Reserved
+</div>
+
+
+
+  <script>
+    let slideIndex = 1;
+    showSlides(slideIndex);
+
+    function plusSlides(n) {
+      showSlides(slideIndex += n);
+    }
+
+    function showSlides(n) {
+      let slides = document.getElementsByClassName("slides");
+      if (n > slides.length) {slideIndex = 1}
+      if (n < 1) {slideIndex = slides.length}
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";  
+      }
+      slides[slideIndex-1].style.display = "block";  
+    }
+    setInterval(() => { plusSlides(1); }, 4000);
+
+
+     let currentIndex = 0;
+  const images = document.querySelectorAll('.right-slider img');
+
+  function changeImage() {
+    images[currentIndex].classList.remove('active');
+    currentIndex = (currentIndex + 1) % images.length;
+    images[currentIndex].classList.add('active');
+  }
+
+  setInterval(changeImage, 3000); 
+
+
+
+  const track = document.querySelector('.testimonial-track');
+  const cards = document.querySelectorAll('.testimonial-card');
+
+  let index = 0;
+
+  function autoSlide() {
+    index++;
+    if (index >= cards.length) {
+      index = 0; 
+    }
+
+    const cardWidth = cards[0].getBoundingClientRect().width + 20; 
+    track.style.transform = `translateX(${-index * cardWidth}px)`;
+  }
+
+   setInterval(autoSlide, 3000);
+
+  </script>
+</body>
+</html>

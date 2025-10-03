@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FAQ Accordion</title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <link href='https://fonts.googleapis.com/css?family=ADLaM Display' rel='stylesheet'>
+    <style>
+        body {
+    font-family: 'ADLaM Display';
+    font-size: 22px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 350px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  color: #0073e6;
+  font-size: 22px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #155FD0;
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00aaff;
+}
+
+
+.hero {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+  h2 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 2rem;
+    color: #2357bb;
+    margin-bottom: 20px;
+  }
+  .accordion-container {
+    max-width: 90%;
+    margin: 0 auto;
+  }
+  .accordion-item {
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #333;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+  .accordion-header {
+    font-weight: 700;
+    font-size: 1.3rem;
+    padding: 15px 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+  }
+  .accordion-header:hover {
+    background: #e8f0fe;
+  }
+  .accordion-icon {
+    font-weight: 700;
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+  }
+  .accordion-icon.rotate {
+    transform: rotate(45deg);
+  }
+  .accordion-body {
+    padding: 15px 20px;
+    font-size: 1.3rem;
+    line-height: 1.5;
+    display: none;
+  }
+  .accordion-body.show {
+    display: block;
+  }
+ 
+  @media (max-width: 480px) {
+    .accordion-header {
+      font-size: 1.1rem;
+      padding: 12px 16px;
+    }
+    .accordion-body {
+      font-size: 0.9rem;
+      padding: 12px 16px;
+    }
+  }
+
+
+  footer {
+    background: url(ocean.jpg) center center/cover no-repeat;
+    color: white;
+    padding: 40px 20px 60px;
+    text-align: center;
+  }
+  .footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .footer-column {
+    min-width: 150px;
+    flex: 1;
+  }
+  .footer-column h3 {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .footer-column ul li {
+    margin: 10px 0;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 22px;
+  }
+  .social-icons {
+    display: flex;
+    margin-top: 20px;
+    column-gap: 20px;
+   
+  }
+  .social-icons img {
+    width: 30px;
+    margin: 0 10px;
+    cursor: pointer;
+    filter: invert(1);
+  }
+  .copyright {
+    color: black;
+    background: white;
+    padding: 10px 0;
+    font-weight: 700;
+    margin-top: 20px;
+    text-align: center;
+  }
+  @media (max-width: 700px) {
+    .footer-container,ul  {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .logo img{
+      width: 100px;
+    }
+    .footer-column {
+      text-align: center;
+      max-width: 300px;
+    }
+  }
+</style>
+</head>
+<body>
+
+   <header>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="our.html">Our Story</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html"><i class="fa fa-user-circle-o" style="font-size:24px"></i></a></li>
+        <li><a href="addtocart.html"><i class="fa fa-shopping-cart" style="font-size:24px"></i></a></li>      
+      </ul>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <img src="54.png">
+  </div>
+
+<h2>FAQ's</h2>
+
+<div class="accordion-container">
+  <div class="accordion-item">
+    <div class="accordion-header">
+      How do I use the bottle?
+      <div class="accordion-icon">+</div>
+    </div>
+    <div class="accordion-body">
+      <p>Instructions on using the bottle will be here...</p>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header">
+      Why am I not getting much water out of the bottle?
+      <div class="accordion-icon">+</div>
+    </div>
+    <div class="accordion-body">
+      <p>Explanation on possible causes for low water output.</p>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header">
+      What contaminants does Ec filter bottle filter?
+      <div class="accordion-icon">+</div>
+    </div>
+    <div class="accordion-body">
+      <p>Details about contaminants filtered by the bottle.</p>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header">
+      How do I know when the filter needs to be replaced?
+      <div class="accordion-icon">+</div>
+    </div>
+    <div class="accordion-body">
+      <p>Guidance on identifying filter replacement time.</p>
+    </div>
+  </div>
+
+
+   <div class="accordion-item">
+    <div class="accordion-header">
+     Why am i not getting much water out of the bottle?
+      <div class="accordion-icon">+</div>
+    </div>
+    <div class="accordion-body">
+      <p>Guidance on identifying filter replacement time.</p>
+    </div>
+  </div>
+
+
+   <div class="accordion-item">
+    <div class="accordion-header">
+      What contaminants does EC filter bottle filter?
+      <div class="accordion-icon">+</div>
+    </div>
+    <div class="accordion-body">
+      <p>Guidance on identifying filter replacement time.</p>
+    </div>
+  </div>
+
+
+   <div class="accordion-item">
+    <div class="accordion-header">
+     How do I use the bottle?
+      <div class="accordion-icon">+</div>
+    </div>
+    <div class="accordion-body">
+      <p>Guidance on identifying filter replacement time.</p>
+    </div>
+  </div>
+
+   <div class="accordion-item">
+    <div class="accordion-header">
+      How do I Know when the filter needs no be replace?
+      <div class="accordion-icon">+</div>
+    </div>
+    <div class="accordion-body">
+      <p>Guidance on identifying filter replacement time.</p>
+    </div>
+  </div>
+
+   <div class="accordion-item">
+    <div class="accordion-header">
+      Why am i not getting much water out of the bottle?
+      <div class="accordion-icon">+</div>
+    </div>
+    <div class="accordion-body">
+      <p>Guidance on identifying filter replacement time.</p>
+    </div>
+  </div>
+ 
+</div><br><br>
+
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>Shop</li>
+        <li>Our Story</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Products</h3>
+      <ul>
+        <li>Water Bottles</li>
+        <li>Accessories</li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Customer Service</h3>
+      <ul>
+        <li>Contact</li>
+        <li>Account</li>
+        <li>Cart</li>
+        <li>Tracking Order</li>
+      </ul>
+      <div class="social-icons">
+       <i class="fa fa-facebook-square" style="font-size:24px"></i>
+        <i class="fa fa-instagram" style="font-size:24px"></i>
+        <i class="fa fa-twitter" style="font-size:24px"></i>
+      </div>
+    </div>
+    <div class="footer-column">
+      <h3>Policies</h3>
+      <ul>
+        <li>Terms & Condition</li>
+        <li>Accessibility Statement</li>
+        <li>Refund & Return Policy</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="copyright">
+  © 2025 Ec Filter Bottles. All Rights Reserved
+</div>
+
+
+<script>
+  const accordions = document.querySelectorAll('.accordion-header');
+
+  accordions.forEach(header => {
+    header.addEventListener('click', () => {
+      const body = header.nextElementSibling;
+      const icon = header.querySelector('.accordion-icon');
+      if (body.classList.contains('show')) {
+        body.classList.remove('show');
+        icon.classList.remove('rotate');
+      } else {
+        document.querySelectorAll('.accordion-body.show').forEach(openBody => {
+          openBody.classList.remove('show');
+          openBody.previousElementSibling.querySelector('.accordion-icon').classList.remove('rotate');
+        });
+        body.classList.add('show');
+        icon.classList.add('rotate');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
